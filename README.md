@@ -1,2 +1,1 @@
-# Odin-project
-# Odin-project
+# A recipe for all
